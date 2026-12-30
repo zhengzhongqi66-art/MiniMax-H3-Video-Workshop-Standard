@@ -1,5 +1,7 @@
 # MiniMax H3 视频工坊
 
+**本地 ComfyUI 标准版** · RunningHub 部署请使用 [RH 专用仓库](https://github.com/zhengzhongqi66-art/MiniMax-H3-Video-Workshop) 的 `main` 分支。
+
 管理图片、视频和音频素材，按片段编排并生成长视频。
 
 基于 ComfyUI 的 MiniMax H3 Ref2VA 视频创作节点，当前正式版本为 **v0.1.3**。
@@ -14,6 +16,17 @@
 - 支持逐段缓存、恢复、重跑，以及项目 ZIP 导入导出。
 - 输出图像、音频与帧率，连接 ComfyUI 官方节点保存成片。
 
+## 从旧仓库迁移
+
+本地用户如果是从旧地址克隆的标准版，**请先切换更新地址**。在插件的 Git 目录中确认工作区干净、当前分支为 `main`，且尚未拉取 RH 版，再执行：
+
+```bash
+git remote set-url origin https://github.com/zhengzhongqi66-art/MiniMax-H3-Video-Workshop-Standard.git
+git pull --ff-only origin main
+```
+
+如果已经拉取 RH 版、使用 ZIP 安装或有本地改动，请先备份工作流与自定义文件，再按[下方说明](#安装)单独安装。两个版本注册相同的 `H3DirectorWorkbench` 节点，不要在同一套 ComfyUI 中同时启用。
+
 ## 安装
 
 需要 ComfyUI 0.45.0 或更新版本，以及可运行 MiniMax H3 的模型和环境。
@@ -21,7 +34,7 @@
 在 `ComfyUI/custom_nodes` 目录打开终端并执行：
 
 ```bash
-git clone https://github.com/zhengzhongqi66-art/MiniMax-H3-Video-Workshop.git ComfyUI-H3-Director-Workbench
+git clone https://github.com/zhengzhongqi66-art/MiniMax-H3-Video-Workshop-Standard.git ComfyUI-H3-Director-Workbench
 ```
 
 也可以下载仓库 ZIP，解压后将文件夹命名为 `ComfyUI-H3-Director-Workbench`，放入 `ComfyUI/custom_nodes/`。
