@@ -66,7 +66,7 @@
     "web/workbench/optimizer_gate.js": "3ab6968717f8e626317d45825e2c776d94c5662b35a27606f76803e255be8cd0",
     "web/workbench/prompt.js": "cafc7b96d5ce2705799a19373d9aa5b39bf6fdabcddae67ee9a0a86a24e69e24",
     "web/workbench/resolution.js": "5269cbbf80b28aa49a42ae583b2f048c143076febbaf312a3e4501a9f1d32fcd",
-    "web/workbench/style.css": "471a0288a00dab7d39ea23fd9f63323e0365402df2c3e9b152abb52e882334c8",
+    "web/workbench/style.css": "40eea75a0de9717cc17b4ad8510459c04dd794d4d47cd773749a14ad0e9971f6",
     "web/workbench/timeline.js": "8440d0c02841a12518e35483ddc17bac440631aa35b3e767964722cb85c6340b",
     "workbench/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "workbench/cache.py": "bac90f414bf4ef4fadbbb86d186cca84b6e1829958c614d835d20559464d870c",
